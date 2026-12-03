@@ -1,8 +1,8 @@
 # Ember Mesa Rally
 
-[![make.fun](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/bounty/best-racing-game-20261202-2000)
-[![game](https://img.shields.io/badge/game-racing-orange)](https://make.fun/bounty/best-racing-game-20261202-2000)
-[![license](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+[![make.fun · best-racing-game-20261202-2000](https://make.fun/badge/best-racing-game-20261202-2000.svg)](https://make.fun/bounty/best-racing-game-20261202-2000?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
+[![rank](https://make.fun/badge/best-racing-game-20261202-2000/encoderrrr/racing-game-02dec/rank.svg)](https://make.fun/bounty/best-racing-game-20261202-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
+[![reward](https://make.fun/badge/best-racing-game-20261202-2000/encoderrrr/racing-game-02dec/reward.svg)](https://make.fun/bounty/best-racing-game-20261202-2000?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
 
 [Enter the bounty on make.fun](https://make.fun/bounty/best-racing-game-20261202-2000)
 
